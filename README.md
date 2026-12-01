@@ -20,6 +20,7 @@ Implementacion en Java de grafos con listas y matrices de adyacencia, con los re
 ## Ejecucion
 
 ```
+Escriba estos dos comandos, uno por uno, con Enter después de cada uno:
 javac -d out src/*.java
 java -cp out MainClass
 ```
